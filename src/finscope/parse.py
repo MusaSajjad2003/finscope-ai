@@ -1,8 +1,11 @@
 """Phase 2a: turn raw 10-K HTML into clean text and locate the key Items."""
 import re
+import warnings
 from dataclasses import dataclass
 
-from bs4 import BeautifulSoup, NavigableString
+from bs4 import BeautifulSoup, NavigableString, XMLParsedAsHTMLWarning
+
+warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
 SKIP_TAGS = {"script", "style", "head", "ix:header"}
 BLOCK_TAGS = {"p", "div", "tr", "li", "ul", "ol", "h1", "h2", "h3", "h4", "h5", "h6",

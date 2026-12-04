@@ -14,7 +14,7 @@ SEC_USER_AGENT = os.getenv("SEC_USER_AGENT", "")
 
 # Gemini (used from Phase 5 onward)
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash")
 
 COMPANIES = {
     "AAPL": {"name": "Apple Inc.", "cik": "0000320193"},

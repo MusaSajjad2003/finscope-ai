@@ -1,0 +1,112 @@
+ticker,fiscal_year,check,status,detail
+AAPL,2023,balance_sheet_identity,pass,gap=0.0000%
+AAPL,2023,gross_profit_identity,pass,gap=0.0000%
+AAPL,2023,revenue_positive,pass,
+AAPL,2023,margins_plausible,pass,gross=44.1% op=29.8% net=25.3%
+AAPL,2023,current_assets_le_total,pass,
+AAPL,2023,capex_non_negative,pass,
+AAPL,2023,core_metrics_present,pass,
+AAPL,2024,balance_sheet_identity,pass,gap=0.0000%
+AAPL,2024,gross_profit_identity,pass,gap=0.0000%
+AAPL,2024,revenue_positive,pass,
+AAPL,2024,margins_plausible,pass,gross=46.2% op=31.5% net=24.0%
+AAPL,2024,current_assets_le_total,pass,
+AAPL,2024,capex_non_negative,pass,
+AAPL,2024,core_metrics_present,pass,
+AAPL,2025,balance_sheet_identity,pass,gap=0.0000%
+AAPL,2025,gross_profit_identity,pass,gap=0.0000%
+AAPL,2025,revenue_positive,pass,
+AAPL,2025,margins_plausible,pass,gross=46.9% op=32.0% net=26.9%
+AAPL,2025,current_assets_le_total,pass,
+AAPL,2025,capex_non_negative,pass,
+AAPL,2025,core_metrics_present,pass,
+AAPL,2026,balance_sheet_identity,pass,gap=0.0000%
+AAPL,2026,gross_profit_identity,pass,gap=0.0000%
+AAPL,2026,revenue_positive,pass,
+AAPL,2026,margins_plausible,pass,gross=48.8% op=33.0% net=27.6%
+AAPL,2026,current_assets_le_total,pass,
+AAPL,2026,capex_non_negative,pass,
+AAPL,2026,core_metrics_present,pass,
+MSFT,2023,balance_sheet_identity,pass,gap=0.0000%
+MSFT,2023,gross_profit_identity,pass,gap=0.0000%
+MSFT,2023,revenue_positive,pass,
+MSFT,2023,margins_plausible,pass,gross=68.9% op=41.8% net=34.1%
+MSFT,2023,current_assets_le_total,pass,
+MSFT,2023,capex_non_negative,pass,
+MSFT,2023,core_metrics_present,pass,
+MSFT,2024,balance_sheet_identity,pass,gap=0.0000%
+MSFT,2024,gross_profit_identity,pass,gap=0.0000%
+MSFT,2024,revenue_positive,pass,
+MSFT,2024,margins_plausible,pass,gross=69.8% op=44.6% net=36.0%
+MSFT,2024,current_assets_le_total,pass,
+MSFT,2024,capex_non_negative,pass,
+MSFT,2024,core_metrics_present,pass,
+MSFT,2025,balance_sheet_identity,pass,gap=0.0000%
+MSFT,2025,gross_profit_identity,pass,gap=0.0000%
+MSFT,2025,revenue_positive,pass,
+MSFT,2025,margins_plausible,pass,gross=68.8% op=45.6% net=36.1%
+MSFT,2025,current_assets_le_total,pass,
+MSFT,2025,capex_non_negative,pass,
+MSFT,2025,core_metrics_present,pass,
+MSFT,2026,balance_sheet_identity,pass,gap=0.0000%
+MSFT,2026,gross_profit_identity,pass,gap=0.0000%
+MSFT,2026,revenue_positive,pass,
+MSFT,2026,margins_plausible,pass,gross=67.9% op=46.8% net=40.3%
+MSFT,2026,current_assets_le_total,pass,
+MSFT,2026,capex_non_negative,pass,
+MSFT,2026,core_metrics_present,pass,
+NVDA,2023,balance_sheet_identity,pass,gap=0.0000%
+NVDA,2023,gross_profit_identity,pass,gap=0.0000%
+NVDA,2023,revenue_positive,pass,
+NVDA,2023,margins_plausible,pass,gross=56.9% op=15.7% net=16.2%
+NVDA,2023,current_assets_le_total,pass,
+NVDA,2023,capex_non_negative,pass,
+NVDA,2023,core_metrics_present,pass,
+NVDA,2024,balance_sheet_identity,pass,gap=0.0000%
+NVDA,2024,gross_profit_identity,pass,gap=0.0000%
+NVDA,2024,revenue_positive,pass,
+NVDA,2024,margins_plausible,pass,gross=72.7% op=54.1% net=48.8%
+NVDA,2024,current_assets_le_total,pass,
+NVDA,2024,capex_non_negative,pass,
+NVDA,2024,core_metrics_present,pass,
+NVDA,2025,balance_sheet_identity,pass,gap=0.0000%
+NVDA,2025,gross_profit_identity,pass,gap=0.0000%
+NVDA,2025,revenue_positive,pass,
+NVDA,2025,margins_plausible,pass,gross=75.0% op=62.4% net=55.8%
+NVDA,2025,current_assets_le_total,pass,
+NVDA,2025,capex_non_negative,pass,
+NVDA,2025,core_metrics_present,pass,
+NVDA,2026,balance_sheet_identity,pass,gap=0.0000%
+NVDA,2026,gross_profit_identity,pass,gap=0.0000%
+NVDA,2026,revenue_positive,pass,
+NVDA,2026,margins_plausible,pass,gross=71.1% op=60.4% net=55.6%
+NVDA,2026,current_assets_le_total,pass,
+NVDA,2026,capex_non_negative,pass,
+NVDA,2026,core_metrics_present,pass,
+AAPL,2024,revenue_found_in_filing_text,pass,informational: tables may show the figure differently
+AAPL,2024,gross_profit_found_in_filing_text,pass,informational: tables may show the figure differently
+AAPL,2024,operating_income_found_in_filing_text,warn,informational: tables may show the figure differently
+AAPL,2025,revenue_found_in_filing_text,pass,informational: tables may show the figure differently
+AAPL,2025,gross_profit_found_in_filing_text,pass,informational: tables may show the figure differently
+AAPL,2025,operating_income_found_in_filing_text,warn,informational: tables may show the figure differently
+AAPL,2026,revenue_found_in_filing_text,pass,informational: tables may show the figure differently
+AAPL,2026,gross_profit_found_in_filing_text,pass,informational: tables may show the figure differently
+AAPL,2026,operating_income_found_in_filing_text,warn,informational: tables may show the figure differently
+MSFT,2024,revenue_found_in_filing_text,pass,informational: tables may show the figure differently
+MSFT,2024,gross_profit_found_in_filing_text,pass,informational: tables may show the figure differently
+MSFT,2024,operating_income_found_in_filing_text,pass,informational: tables may show the figure differently
+MSFT,2025,revenue_found_in_filing_text,pass,informational: tables may show the figure differently
+MSFT,2025,gross_profit_found_in_filing_text,pass,informational: tables may show the figure differently
+MSFT,2025,operating_income_found_in_filing_text,pass,informational: tables may show the figure differently
+MSFT,2026,revenue_found_in_filing_text,pass,informational: tables may show the figure differently
+MSFT,2026,gross_profit_found_in_filing_text,pass,informational: tables may show the figure differently
+MSFT,2026,operating_income_found_in_filing_text,pass,informational: tables may show the figure differently
+NVDA,2024,revenue_found_in_filing_text,pass,informational: tables may show the figure differently
+NVDA,2024,gross_profit_found_in_filing_text,warn,informational: tables may show the figure differently
+NVDA,2024,operating_income_found_in_filing_text,pass,informational: tables may show the figure differently
+NVDA,2025,revenue_found_in_filing_text,pass,informational: tables may show the figure differently
+NVDA,2025,gross_profit_found_in_filing_text,warn,informational: tables may show the figure differently
+NVDA,2025,operating_income_found_in_filing_text,pass,informational: tables may show the figure differently
+NVDA,2026,revenue_found_in_filing_text,pass,informational: tables may show the figure differently
+NVDA,2026,gross_profit_found_in_filing_text,warn,informational: tables may show the figure differently
+NVDA,2026,operating_income_found_in_filing_text,pass,informational: tables may show the figure differently
