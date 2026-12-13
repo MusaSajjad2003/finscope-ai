@@ -1,0 +1,20 @@
+[
+  {"id":"Q01","question":"What risks does Apple describe from relying on suppliers and manufacturing in China and Asia?","ticker":"AAPL","pattern":"(?=.*(?:China|Asia))(?=.*(?:manufactur|supplier|outsourc))"},
+  {"id":"Q02","question":"How does Apple discuss tariffs and trade restrictions?","ticker":"AAPL","pattern":"tariff"},
+  {"id":"Q03","question":"What does Apple say about share repurchases and dividends?","ticker":"AAPL","pattern":"repurchase|dividend"},
+  {"id":"Q04","question":"What foreign currency exchange rate risks does Apple face?","ticker":"AAPL","pattern":"(?=.*(?:foreign|currenc))(?=.*(?:exchange|hedg))"},
+  {"id":"Q05","question":"How does Apple describe the impact of the Digital Markets Act and App Store regulation?","ticker":"AAPL","pattern":"Digital Markets Act|\\bDMA\\b|App Store"},
+  {"id":"Q06","question":"What products and services does Apple sell?","ticker":"AAPL","pattern":"iPhone|iPad|Wearables|Services"},
+  {"id":"Q07","question":"How does Microsoft describe its investments in artificial intelligence?","ticker":"MSFT","pattern":"artificial intelligence|\\bAI\\b"},
+  {"id":"Q08","question":"What does Microsoft say about Azure and cloud revenue growth?","ticker":"MSFT","pattern":"(?=.*Azure)(?=.*(?:revenue|growth|increase))"},
+  {"id":"Q09","question":"What cybersecurity threats and data breach risks does Microsoft disclose?","ticker":"MSFT","pattern":"cyber|data breach|security breach"},
+  {"id":"Q10","question":"How does Microsoft describe competition in its markets?","ticker":"MSFT","pattern":"compet"},
+  {"id":"Q11","question":"What interest rate and foreign currency risks does Microsoft report?","ticker":"MSFT","pattern":"interest rate|foreign currenc"},
+  {"id":"Q12","question":"How does Microsoft describe capital expenditures and data center investments?","ticker":"MSFT","pattern":"(?=.*(?:capital expenditure|property and equipment|data center))(?=.*(?:invest|increase|expenditure|spend))"},
+  {"id":"Q13","question":"What export control restrictions affect NVIDIA's data center products?","ticker":"NVDA","pattern":"export control|export licen|licen[sc]e requirement"},
+  {"id":"Q14","question":"How reliant is NVIDIA on TSMC and other foundries for manufacturing?","ticker":"NVDA","pattern":"TSMC|Taiwan Semiconductor|foundr"},
+  {"id":"Q15","question":"How concentrated is NVIDIA's revenue among a few customers?","ticker":"NVDA","pattern":"(?=.*customer)(?=.*(?:accounted for|concentrat|significant portion))"},
+  {"id":"Q16","question":"What drove changes in NVIDIA's gross margin?","ticker":"NVDA","pattern":"gross margin"},
+  {"id":"Q17","question":"What is NVIDIA's strategy for accelerated computing and AI platforms?","ticker":"NVDA","pattern":"accelerated computing|\\bAI\\b"},
+  {"id":"Q18","question":"Which companies discuss supply constraints or component shortages?","pattern":"(?=.*(?:supply|component))(?=.*(?:shortage|constraint|disruption))"}
+]

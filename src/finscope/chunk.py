@@ -82,4 +82,4 @@ def chunks_for_filing(meta: dict, sections: dict) -> list:
                 "extraction_method": sec.method,
                 "source_url": meta["url"],
             })
-    return rows
+            return rows

@@ -7,14 +7,15 @@ load_dotenv()
 ROOT = Path(__file__).resolve().parents[2]
 DATA_RAW = ROOT / "data" / "raw"
 DATA_PROCESSED = ROOT / "data" / "processed"
-DATA_RAW.mkdir(parents=True, exist_ok=True)
-DATA_PROCESSED.mkdir(parents=True, exist_ok=True)
+DATA_EVAL = ROOT / "data" / "eval"
+for _d in (DATA_RAW, DATA_PROCESSED, DATA_EVAL):
+    _d.mkdir(parents=True, exist_ok=True)
 
 SEC_USER_AGENT = os.getenv("SEC_USER_AGENT", "")
 
-# Gemini (used from Phase 5 onward)
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash")
+GEMINI_EMBED_MODEL = os.getenv("GEMINI_EMBED_MODEL", "gemini-embedding-001")
 
 COMPANIES = {
     "AAPL": {"name": "Apple Inc.", "cik": "0000320193"},
