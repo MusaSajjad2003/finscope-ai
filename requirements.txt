@@ -1,8 +1,7 @@
-requests
+streamlit
 pandas
 numpy
-python-dotenv
-beautifulsoup4
-lxml
 pyarrow
-pytest
+requests
+python-dotenv
+plotly

@@ -1,0 +1,7 @@
+auto_filter,mode,recall_at_5,precision_at_5,mrr,questions
+False,bm25,0.889,0.644,0.708,18
+False,dense,1.0,0.711,0.861,18
+False,hybrid,1.0,0.778,0.944,18
+True,bm25,1.0,0.956,0.935,18
+True,dense,1.0,0.789,0.907,18
+True,hybrid,1.0,0.922,1.0,18

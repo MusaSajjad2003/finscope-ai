@@ -1,5 +1,10 @@
 .venv/
+.venv-nlp/
+.venv-app/
 __pycache__/
 .env
+.streamlit/secrets.toml
 data/raw/
 .pytest_cache/
+data/processed/embeddings_checkpoint*
+*.tmp
