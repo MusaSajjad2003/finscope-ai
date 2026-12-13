@@ -4,7 +4,7 @@ Evidence-based financial research and intelligence platform. It reads SEC 10-K f
 Microsoft and NVIDIA, calculates financial indicators from SEC XBRL data, measures management tone with
 FinBERT, answers questions with citations, and flags places where commentary tone and financial momentum disagree.
 
-**Live demo:** PASTE-YOUR-STREAMLIT-URL-HERE
+**Live demo:**(https://finscope-ai-musa.streamlit.app/)
 
 Academic research-support prototype (COMSATS University Islamabad). Not investment advice.
 
